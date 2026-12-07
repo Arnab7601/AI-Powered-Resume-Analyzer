@@ -95,3 +95,7 @@ history storage is unavailable.
   keyword-overlap fallback.
 - Do not upload sensitive personal documents to a public deployment without adding
   authentication, access controls, retention policies and secure storage.
+
+## Author
+
+Arnab Maity
