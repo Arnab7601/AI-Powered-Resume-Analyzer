@@ -98,5 +98,6 @@ history storage is unavailable.
 
 ## Author
 
-Arnab Maity
+**Arnab Maity**
+
 GitHub: https://github.com/Arnab7601
